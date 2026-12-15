@@ -1,4 +1,5 @@
 # selection sort algorithm implementation 
+# sorting from the start
 
 def selection_sort(arr):
     for i in range(len(arr)-1):
