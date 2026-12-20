@@ -14,7 +14,7 @@ def selection_sort(arr):
         
 
 def main():
-    arr = [ 29,10,14,37]  
+    arr = [ 2,10,4,7]  
     answer = selection_sort(arr)
     print(answer)
     
